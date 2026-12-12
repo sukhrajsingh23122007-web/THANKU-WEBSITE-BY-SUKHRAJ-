@@ -1,0 +1,357 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#251C18">
+
+  <title>A Little Thank You 🤎</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="background-glow glow-one"></div>
+  <div class="background-glow glow-two"></div>
+
+  <!-- STEP 1: NAME -->
+
+  <section class="welcome-screen" id="welcomeScreen">
+
+    <div class="welcome-card" id="nameStep">
+
+      <div class="welcome-decoration">✦</div>
+
+      <p class="eyebrow">A LITTLE SURPRISE FOR YOU</p>
+
+      <h1>Before we<br><span>begin...</span></h1>
+
+      <p class="welcome-description">
+        I'd love to know who's here!
+        First, tell me your name. 🤎
+      </p>
+
+      <form id="nameForm">
+
+        <label for="visitorName">YOUR NAME</label>
+
+        <input
+          type="text"
+          id="visitorName"
+          placeholder="Enter your name..."
+          maxlength="30"
+          autocomplete="given-name"
+          required
+        >
+
+        <button type="submit" class="primary-button">
+          Continue <span>→</span>
+        </button>
+
+      </form>
+
+      <div class="welcome-footer">
+        MADE WITH GRATITUDE BY SUKHRAJ 🤎
+      </div>
+
+    </div>
+
+
+    <!-- STEP 2: WISH TYPE -->
+
+    <div class="welcome-card wish-card" id="wishStep" hidden>
+
+      <div class="welcome-decoration">✧</div>
+
+      <p class="eyebrow">ONE LITTLE QUESTION</p>
+
+      <h1>How did you<br><span>wish me?</span></h1>
+
+      <p class="welcome-description">
+        I'd love to know how you made my birthday special.
+        You can select more than one!
+      </p>
+
+      <form id="wishForm">
+
+        <div class="wish-options">
+
+          <label class="wish-option">
+            <input type="checkbox" name="wishType" value="WhatsApp Message">
+            <span>💬</span>
+            <span class="option-text">WhatsApp Message</span>
+            <span class="option-check">✓</span>
+          </label>
+
+          <label class="wish-option">
+            <input type="checkbox" name="wishType" value="Phone Call">
+            <span>📞</span>
+            <span class="option-text">Phone Call</span>
+            <span class="option-check">✓</span>
+          </label>
+
+          <label class="wish-option">
+            <input type="checkbox" name="wishType" value="Instagram / Social Media">
+            <span>📸</span>
+            <span class="option-text">Instagram / Social Media</span>
+            <span class="option-check">✓</span>
+          </label>
+
+          <label class="wish-option">
+            <input type="checkbox" name="wishType" value="In Person">
+            <span>🤝</span>
+            <span class="option-text">In Person</span>
+            <span class="option-check">✓</span>
+          </label>
+
+          <label class="wish-option">
+            <input type="checkbox" name="wishType" value="Gift + Wish">
+            <span>🎁</span>
+            <span class="option-text">Gift + Wish</span>
+            <span class="option-check">✓</span>
+          </label>
+
+          <label class="wish-option">
+            <input type="checkbox" name="wishType" value="Other">
+            <span>💌</span>
+            <span class="option-text">Other</span>
+            <span class="option-check">✓</span>
+          </label>
+
+        </div>
+
+        <p class="selection-error" id="selectionError" hidden>
+          Please select at least one option.
+        </p>
+
+        <button type="submit" class="primary-button">
+          See Your Surprise <span>→</span>
+        </button>
+
+        <button type="button" class="back-button" id="backButton">
+          ← Go Back
+        </button>
+
+      </form>
+
+    </div>
+
+  </section>
+
+
+  <!-- MAIN WEBSITE -->
+
+  <main id="mainWebsite" hidden>
+
+    <!-- HERO -->
+
+    <section class="hero section">
+
+      <p class="eyebrow">A PERSONAL NOTE FOR YOU</p>
+
+      <h1 id="personalGreeting">Dear You! 🤎</h1>
+
+      <h2>You Made My Day Special.</h2>
+
+      <p class="hero-description">
+        Before you go, I just want to say something...
+      </p>
+
+      <a href="#thankYou" class="scroll-button">
+        Discover Your Message ↓
+      </a>
+
+    </section>
+
+
+    <!-- PERSONALIZED THANK YOU -->
+
+    <section class="section content-section reveal" id="thankYou">
+
+      <article class="message-card">
+
+        <span class="card-symbol">✧</span>
+
+        <p class="eyebrow">FIRST OF ALL</p>
+
+        <h2>A Little Thank You</h2>
+
+        <div class="divider"></div>
+
+        <p id="personalMessage">
+          Thank you so much for taking a moment
+          to wish me on my birthday!
+        </p>
+
+        <p>
+          Whether it was a simple message, a call,
+          or a beautiful wish, it genuinely brought
+          a smile to my face.
+        </p>
+
+        <p>
+          I may not be able to reply with something
+          extraordinary, but please know that your
+          wishes mean a lot to me.
+        </p>
+
+        <p>
+          I'm truly grateful to have people like
+          you around.<br>
+          please scroll down
+        </p>
+
+      </article>
+
+    </section>
+
+
+    <!-- APPRECIATION -->
+
+    <section class="section appreciation reveal">
+
+      <p class="eyebrow">A SMALL REMINDER</p>
+
+      <h2>You Matter.</h2>
+
+      <p>
+        Sometimes, it's the smallest gestures
+        that make the biggest memories.
+      </p>
+
+      <p>
+        Your wish was one of those little things
+        that made my day even better.
+      </p>
+
+      <p class="highlight-text">
+        Thank you for being a part of my special day. 🤎
+      </p>
+
+    </section>
+
+
+    <!-- GIFT SECTION -->
+
+    <section class="section gift-section reveal" id="gift">
+
+      <p class="eyebrow">AND NOW...</p>
+
+      <h2>Wait... One More Thing!</h2>
+
+      <p class="gift-description">
+        I have a little surprise for you.
+        It's nothing big, just a small way
+        of saying thank you!
+      </p>
+
+      <button
+        type="button"
+        class="gift-button"
+        id="giftButton"
+        aria-expanded="false"
+        aria-controls="giftReveal"
+      >
+
+        <div class="gift-visual">
+
+          <div class="gift-glow"></div>
+
+          <div class="gift-lid" id="giftLid">
+            <div class="gift-bow">
+              <span></span>
+              <span></span>
+            </div>
+          </div>
+
+          <div class="gift-box">
+            <div class="gift-ribbon"></div>
+          </div>
+
+        </div>
+
+        <span class="gift-label">
+          🎁 Tap to Open Your Gift
+        </span>
+
+        <span class="gift-hint">
+          Go on, it's specially for you!
+        </span>
+
+      </button>
+
+
+      <!-- GIFT REVEAL -->
+
+      <div class="gift-reveal" id="giftReveal" hidden>
+
+        <div class="sparkle-text">✦ ✧ ✦ ✧ ✦</div>
+
+        <img
+          src="assets/teddy-thank-you.png"
+          alt="Cute teddy bear holding a Thank You heart"
+          class="teddy-image"
+        >
+
+        <h3>Keep Smiling, Keep Shining!</h3>
+
+        <p>
+          Never stop being the wonderful
+          person you are. 🤎
+        </p>
+
+      </div>
+
+    </section>
+
+
+    <!-- CLOSING -->
+
+    <section class="section closing reveal">
+
+      <div class="divider"></div>
+
+      <p class="eyebrow">UNTIL NEXT TIME</p>
+
+      <h2>Stay Amazing!</h2>
+
+      <p>
+        Sending you lots of good wishes,
+        happiness and positive vibes.
+      </p>
+
+      <div class="signature">
+        With gratitude,
+      </div>
+
+      <div class="signature-name">
+        Your Birthday Boy 🤎
+      </div>
+
+    </section>
+
+
+    <footer>
+      <span>THANK YOU FOR BEING HERE</span>
+      <span>✦ MADE WITH 🤎</span>
+    </footer>
+
+  </main>
+
+
+  <div id="confettiLayer" class="confetti-layer"></div>
+
+  <script src="script.js"></script>
+
+  <div class="creator-watermark">
+  Made with 🤎 by <span>Raj</span>
+</div>
+
+</body>
+</html>
